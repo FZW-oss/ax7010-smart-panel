@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 842" width="1120" height="842" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1120" height="842" fill="#ffffff"/>
+
+  <text x="40" y="40" font-size="23" font-weight="700" fill="#0f172a">离线优先 × 云端增强：AX7010 + 广和通 SC171 双模控制面板架构</text>
+  <text x="40" y="64" font-size="13" fill="#64748b">AX7010（XC7Z010）负责硬实时控制；广和通 SC171 负责连接与端侧 AI —— SC171 或网络不在线时，本地功能不受影响。</text>
+
+  <!-- 云端与应用层 -->
+  <rect x="40" y="86" width="1040" height="120" rx="16" fill="#faf5ff" stroke="#c084fc" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="60" y="110" font-size="14" font-weight="700" fill="#7e22ce">云端与应用层（仅在云端模式使用）</text>
+  <g font-size="14">
+    <rect x="64" y="126" width="300" height="62" rx="10" fill="#ffffff" stroke="#d8b4fe"/>
+    <text x="214" y="151" text-anchor="middle" font-weight="700" fill="#3b0764">云平台 / MQTT Broker</text>
+    <text x="214" y="172" text-anchor="middle" font-size="12" fill="#6b7280">设备影子 · 指令下发 · 数据落库</text>
+
+    <rect x="390" y="126" width="300" height="62" rx="10" fill="#ffffff" stroke="#d8b4fe"/>
+    <text x="540" y="151" text-anchor="middle" font-weight="700" fill="#3b0764">手机 App / 小程序</text>
+    <text x="540" y="172" text-anchor="middle" font-size="12" fill="#6b7280">远程查看 · 场景切换 · 推送</text>
+
+    <rect x="716" y="126" width="340" height="62" rx="10" fill="#ffffff" stroke="#d8b4fe"/>
+    <text x="886" y="151" text-anchor="middle" font-weight="700" fill="#3b0764">云端大模型 / 语音服务（可选）</text>
+    <text x="886" y="172" text-anchor="middle" font-size="12" fill="#6b7280">自然语言理解；也可在 SC171 本地完成</text>
+  </g>
+
+  <!-- 云 <-> SC171 -->
+  <line x1="560" y1="234" x2="560" y2="209" stroke="#2563eb" stroke-width="2" marker-start="url(#arr-b)" marker-end="url(#arr-b)"/>
+  <text x="574" y="227" font-size="12" fill="#1d4ed8">MQTT / HTTPS · 5G 或 Wi-Fi 6</text>
+
+  <!-- SC171 -->
+  <rect x="40" y="236" width="1040" height="152" rx="16" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.8"/>
+  <text x="64" y="264" font-size="17" font-weight="700" fill="#1d4ed8">广和通 SC171 智能模组 / SC171 开发套件 V3（边缘网关 + 端侧 AI）</text>
+  <rect x="880" y="248" width="180" height="24" rx="12" fill="#dbeafe" stroke="#93c5fd"/>
+  <text x="970" y="265" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">云端模式：在线增强</text>
+
+  <g font-size="13" fill="#1e3a8a">
+    <rect x="64" y="282" width="150" height="34" rx="8" fill="#ffffff" stroke="#bfdbfe"/>
+    <text x="139" y="304" text-anchor="middle">5G Sub-6 SA / NSA</text>
+    <rect x="226" y="282" width="150" height="34" rx="8" fill="#ffffff" stroke="#bfdbfe"/>
+    <text x="301" y="304" text-anchor="middle">Wi-Fi 6 · BT 5.2</text>
+    <rect x="388" y="282" width="200" height="34" rx="8" fill="#ffffff" stroke="#bfdbfe"/>
+    <text x="488" y="304" text-anchor="middle">QCM6490 八核 · 12 TOPS</text>
+    <rect x="600" y="282" width="190" height="34" rx="8" fill="#ffffff" stroke="#bfdbfe"/>
+    <text x="695" y="304" text-anchor="middle">Android / Linux / Windows</text>
+    <rect x="802" y="282" width="150" height="34" rx="8" fill="#ffffff" stroke="#bfdbfe"/>
+    <text x="877" y="304" text-anchor="middle">GNSS 北斗 / GPS</text>
+
+    <rect x="64" y="328" width="280" height="40" rx="8" fill="#dbeafe" stroke="#93c5fd"/>
+    <text x="204" y="353" text-anchor="middle" font-weight="700" fill="#1e3a8a">Ubuntu 20.04 · ROS 2 · Fibo AI Stack</text>
+    <rect x="356" y="328" width="200" height="40" rx="8" fill="#dbeafe" stroke="#93c5fd"/>
+    <text x="456" y="353" text-anchor="middle" font-weight="700" fill="#1e3a8a">MQTT 上报与远程控制</text>
+    <rect x="568" y="328" width="230" height="40" rx="8" fill="#dbeafe" stroke="#93c5fd"/>
+    <text x="683" y="353" text-anchor="middle" font-weight="700" fill="#1e3a8a">自然语言 → 结构化命令</text>
+    <rect x="810" y="328" width="230" height="40" rx="8" fill="#dbeafe" stroke="#93c5fd"/>
+    <text x="925" y="353" text-anchor="middle" font-weight="700" fill="#1e3a8a">NTP 校时 · 场景 / 词表 OTA</text>
+  </g>
+
+  <!-- SC171 <-> UART link -->
+  <line x1="300" y1="404" x2="300" y2="388" stroke="#b45309" stroke-width="2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="314" y="400" font-size="12" fill="#92400e">下行指令 0x01–0x08（含 OTA）</text>
+  <line x1="820" y1="388" x2="820" y2="404" stroke="#b45309" stroke-width="2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="834" y="400" font-size="12" fill="#92400e">上行状态 0x86 / 事件 / 心跳 0x80</text>
+
+  <!-- UART link -->
+  <rect x="140" y="408" width="840" height="78" rx="12" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.6"/>
+  <text x="560" y="431" text-anchor="middle" font-size="14.5" font-weight="700" fill="#92400e">UART 串口链路 · 115200 8N1 · 3.3 V TTL、共地（SC171 UART ↔ AX7010 扩展口）</text>
+  <text x="560" y="454" text-anchor="middle" font-size="13" fill="#78350f" font-family="Consolas,'Courier New',monospace">| AA 55 | VER | SEQ | CMD | LEN | PAYLOAD | CRC16 |</text>
+  <text x="560" y="474" text-anchor="middle" font-size="12" fill="#92400e">约 2 ms 完成一帧收发；断链 / 超时由 SC171 侧标记离线，AX7010 不等待、不阻塞。</text>
+
+  <!-- UART <-> AX7010 -->
+  <line x1="300" y1="486" x2="300" y2="512" stroke="#b45309" stroke-width="2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <line x1="820" y1="512" x2="820" y2="486" stroke="#b45309" stroke-width="2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="314" y="503" font-size="12" fill="#047857">命令进入同一个 panel_core 状态机</text>
+  <text x="834" y="503" font-size="12" fill="#047857">状态回读：灯 / 风扇 / 插座 / 场景 / 静音</text>
+
+  <!-- AX7010 -->
+  <rect x="40" y="512" width="1040" height="160" rx="16" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
+  <text x="64" y="540" font-size="17" font-weight="700" fill="#047857">AX7010 · XC7Z010-1CLG400C · PL 纯逻辑（无操作系统 / 无网络 / 上电即工作）</text>
+  <rect x="880" y="524" width="180" height="24" rx="12" fill="#d1fae5" stroke="#6ee7b7"/>
+  <text x="970" y="541" text-anchor="middle" font-size="12" font-weight="700" fill="#065f46">离线模式：本地兜底</text>
+
+  <g>
+    <rect x="64" y="558" width="232" height="46" rx="8" fill="#ffffff" stroke="#a7f3d0"/>
+    <text x="180" y="578" text-anchor="middle" font-size="13.5" font-weight="700" fill="#065f46">panel_core</text>
+    <text x="180" y="595" text-anchor="middle" font-size="11.5" fill="#475569">状态机 · 仲裁 · 手动优先</text>
+
+    <rect x="310" y="558" width="232" height="46" rx="8" fill="#ffffff" stroke="#a7f3d0"/>
+    <text x="426" y="578" text-anchor="middle" font-size="13.5" font-weight="700" fill="#065f46">asr_link</text>
+    <text x="426" y="595" text-anchor="middle" font-size="11.5" fill="#475569">SPI 驱动 · 双词表 · 校验</text>
+
+    <rect x="556" y="558" width="232" height="46" rx="8" fill="#ffffff" stroke="#a7f3d0"/>
+    <text x="672" y="578" text-anchor="middle" font-size="13.5" font-weight="700" fill="#065f46">panel_io</text>
+    <text x="672" y="595" text-anchor="middle" font-size="11.5" fill="#475569">PWM 25 kHz · 继电器 · 蜂鸣</text>
+
+    <rect x="802" y="558" width="232" height="46" rx="8" fill="#ffffff" stroke="#a7f3d0"/>
+    <text x="918" y="578" text-anchor="middle" font-size="13.5" font-weight="700" fill="#065f46">lcd_status</text>
+    <text x="918" y="595" text-anchor="middle" font-size="11.5" fill="#475569">ST7920 12864 中文界面</text>
+
+    <rect x="64" y="612" width="232" height="46" rx="8" fill="#ffffff" stroke="#a7f3d0"/>
+    <text x="180" y="632" text-anchor="middle" font-size="13.5" font-weight="700" fill="#065f46">timer_menu</text>
+    <text x="180" y="649" text-anchor="middle" font-size="11.5" fill="#475569">单次 / 每日定时 · 提前预告</text>
+
+    <rect x="310" y="612" width="232" height="46" rx="8" fill="#ffffff" stroke="#a7f3d0"/>
+    <text x="426" y="632" text-anchor="middle" font-size="13.5" font-weight="700" fill="#065f46">scene_store</text>
+    <text x="426" y="649" text-anchor="middle" font-size="11.5" fill="#475569">24LC04 EEPROM · 掉电恢复</text>
+
+    <rect x="556" y="612" width="232" height="46" rx="8" fill="#ffffff" stroke="#a7f3d0"/>
+    <text x="672" y="632" text-anchor="middle" font-size="13.5" font-weight="700" fill="#065f46">offline_guard</text>
+    <text x="672" y="649" text-anchor="middle" font-size="11.5" fill="#475569">KEY1 急停上锁 · 松键检查</text>
+
+    <rect x="802" y="612" width="232" height="46" rx="8" fill="#ffffff" stroke="#a7f3d0"/>
+    <text x="918" y="632" text-anchor="middle" font-size="13.5" font-weight="700" fill="#065f46">matrix_keypad · video_link</text>
+    <text x="918" y="649" text-anchor="middle" font-size="11.5" fill="#475569">4×4 键盘消抖 · HDMI 画面</text>
+  </g>
+
+  <!-- AX7010 <-> peripherals -->
+  <line x1="560" y1="672" x2="560" y2="694" stroke="#475569" stroke-width="2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+
+  <!-- peripherals -->
+  <rect x="40" y="696" width="1040" height="78" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <text x="64" y="716" font-size="12.5" font-weight="700" fill="#475569">外设（J10 排线 / 板载接口，Bank 34 · LVCMOS33）</text>
+  <g font-size="12.5" fill="#334155" text-anchor="middle">
+    <rect x="64" y="724" width="155" height="36" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="141" y="747">LD3320 语音模块</text>
+    <rect x="229" y="724" width="155" height="36" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="306" y="747">ST7920 12864 屏</text>
+    <rect x="394" y="724" width="155" height="36" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="471" y="747">4×4 矩阵键盘</text>
+    <rect x="559" y="724" width="155" height="36" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="636" y="747" font-size="11.5">灯带 · 风扇 · 插座</text>
+    <rect x="724" y="724" width="155" height="36" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="801" y="747">DS1302 + 24LC04</text>
+    <rect x="889" y="724" width="155" height="36" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="966" y="747">HDMI 输出</text>
+  </g>
+
+  <!-- footer -->
+  <rect x="40" y="788" width="1040" height="40" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="560" y="813" text-anchor="middle" font-size="12.5" fill="#334155">仲裁优先级：KEY1 急停 ＞ 本地手动（10 s 锁） ＞ 本地语音 / 键盘 ＞ SC171 云端指令　｜　云端指令复用 panel_core 校验，不绕过越界拒绝与风扇保护</text>
+</svg>

@@ -1,0 +1,4 @@
+_check_*.png
+.DS_Store
+Thumbs.db
+*.tmp
